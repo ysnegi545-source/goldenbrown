@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Golden Brown | Streetwear x Gothic</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Golden Brown</h1>
+        <p>Streetwear meets Gothic Aesthetics</p>
+    </header>
+
+    <section class="products">
+        <div class="product">
+            <img src="https://i.imgur.com/Dl5G9If.jpeg" alt="sample">
+            <h3>GB Black Flame Hoodie</h3>
+            <p>$40</p>
+        </div>
+
+        <div class="product">
+            <img src="https://i.imgur.com/Dl5G9If.jpeg" alt="sample">
+            <h3>GB Dark Angel Tee</h3>
+            <p>$25</p>
+        </div>
+
+        <div class="product">
+            <img src="https://i.imgur.com/Dl5G9If.jpeg" alt="sample">
+            <h3>GB Nightfall Jacket</h3>
+            <p>$70</p>
+        </div>
+
+        <div class="product">
+            <img src="https://i.imgur.com/Dl5G9If.jpeg" alt="sample">
+            <h3>GB Skull Varsity</h3>
+            <p>$55</p>
+        </div>
+
+        <div class="product">
+            <img src="https://i.imgur.com/Dl5G9If.jpeg" alt="sample">
+            <h3>GB Chain Tee</h3>
+            <p>$30</p>
+        </div>
+
+        <div class="product">
+            <img src="https://i.imgur.com/Dl5G9If.jpeg" alt="sample">
+            <h3>GB Raven Hoodie</h3>
+            <p>$45</p>
+        </div>
+    </section>
+
+</body>
+</html>
